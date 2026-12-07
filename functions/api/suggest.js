@@ -78,7 +78,13 @@ function reply(request, status, message) {
   return new Response(page, { status, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
 }
 
+// Spam guard: at most this many suggestions are saved per day, from everyone together.
+const DAILY_LIMIT = 40;
+
 export async function onRequestPost({ request, env }) {
+  // Only this site's own form may post here.
+  const origin = request.headers.get('Origin');
+  if (origin && origin !== new URL(request.url).origin) return reply(request, 403, 'Please use the form on Kafé Bangkok.');
   let form;
   try {
     form = await request.formData();
@@ -93,6 +99,9 @@ export async function onRequestPost({ request, env }) {
 
   const when = new Date().toISOString();
   if (env.DB) {
+    const since = new Date(Date.now() - 864e5).toISOString();
+    const { n } = await env.DB.prepare('SELECT COUNT(*) AS n FROM kafe_suggestions WHERE created_at > ?').bind(since).first();
+    if (n >= DAILY_LIMIT) return reply(request, 429, 'We’ve had a lot of suggestions today. Please try again tomorrow.');
     await env.DB.prepare("INSERT INTO kafe_suggestions (id, created_at, status, data) VALUES (?, ?, 'new', ?)")
       .bind(crypto.randomUUID(), when, JSON.stringify(suggestion))
       .run();

@@ -346,6 +346,8 @@ const en = {
 
   // Footer
   'footer.byline': 'Kafé Bangkok · a project by Dilshan Gulati',
+  'footer.privacy': 'Privacy: no cookies and no ads. Visits are counted anonymously, and an email you add to a suggestion is only used to reply to you.',
+  'footer.copyright': '© 2026 Dilshan Gulati. All rights reserved.',
   'footer.portfolio': 'Portfolio',
   'footer.how': 'How it works',
   'footer.suggest': 'Suggest a café',
@@ -766,6 +768,8 @@ const th = {
   'suggest.again': 'แนะนำร้านอื่นอีก',
 
   'footer.byline': 'Kafé Bangkok · โปรเจกต์โดย Dilshan Gulati',
+  'footer.privacy': 'ความเป็นส่วนตัว: ไม่มีคุกกี้และไม่มีโฆษณา นับการเข้าชมแบบไม่ระบุตัวตน และอีเมลที่คุณใส่ในคำแนะนำจะใช้เพื่อตอบกลับคุณเท่านั้น',
+  'footer.copyright': '© 2026 Dilshan Gulati สงวนลิขสิทธิ์',
   'footer.portfolio': 'ผลงาน',
   'footer.how': 'ใช้งานยังไง',
   'footer.suggest': 'แนะนำคาเฟ่',
