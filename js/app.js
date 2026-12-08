@@ -125,6 +125,22 @@ function countZones(allCafes) {
     }));
 }
 
+// The Area dropdown: our zones plus every place that only has OpenStreetMap
+// cafés (meta.areas, written with osm-cafes.json). Each gets its region
+// ('bangkok' or 'thailand') and the number of cafés of both kinds.
+function allZoneList(stats) {
+  const areas = meta.areas || {};
+  const list = stats.map((zone) => ({ ...zone, osm: areas[zone.name]?.osm || 0, region: areas[zone.name]?.region || 'bangkok' }));
+  const known = new Set(list.map((zone) => zone.name));
+  for (const [name, area] of Object.entries(areas)) {
+    if (!known.has(name) && area.osm > 0) list.push({ name, count: 0, topMoods: [], osm: area.osm, region: area.region });
+  }
+  return list.sort((a, b) => a.name.localeCompare(b.name));
+}
+
+// A zone with no hand-picked cafés: its OpenStreetMap cafés are the results
+const onlyOsmZone = (zone) => zone !== 'Anywhere' && !zoneStats.some((stat) => stat.name === zone);
+
 // Saved filters could be from an older version of the site (say a zone was
 // renamed), so keep only values that still make sense and use defaults for the rest.
 function cleanPrefs(savedPrefs, zoneNames) {
@@ -592,6 +608,11 @@ function update() {
   shownCount = Math.min(RESULTS_BATCH, currentResults.length);
   renderResults(currentResults, shownCount, meta, saved, compareIds);
   if (currentResults.length === 0) setEmptyMessage(emptyMessage());
+  // A province with only OpenStreetMap cafés: open that list straight away
+  if (onlyOsmZone(prefs.zone) && !osmListOpen) {
+    osmListOpen = true;
+    needOsm().catch(() => {});
+  }
   updateOsm();
   // The map also shows when only OpenStreetMap cafés fit (say, a search for "Starbucks")
   const osmOnMap = osmState === 'ready' ? osmResults.length : 0;
@@ -845,13 +866,13 @@ function useInFinder(chatPrefs) {
 function startFinder() {
   const form = document.getElementById('filters');
   zoneStats = countZones(cafes);
-  zoneNames = zoneStats.map((zone) => zone.name);
+  zoneNames = allZoneList(zoneStats).map((zone) => zone.name);
   filterForm = form;
   sortSelect = document.getElementById('sort');
 
   // Each line in meta.lines with how many cafés are on it, for the Line dropdown
   lineStats = meta.lines.map((name) => ({ name, count: cafes.filter((cafe) => cafe.line.includes(name)).length }));
-  buildFilterControls(form, meta, zoneStats, lineStats);
+  buildFilterControls(form, meta, allZoneList(zoneStats), lineStats);
 
   // Bring back the filters and sort order. A shared link (#m=date...) wins
   // over what this browser saved last time.
@@ -1055,7 +1076,7 @@ function changeLanguage(newLang) {
 
   showCafeSummary();
   showCafeOfTheDay(true);
-  buildFilterControls(filterForm, meta, zoneStats, lineStats);
+  buildFilterControls(filterForm, meta, allZoneList(zoneStats), lineStats);
   writePrefs(filterForm, prefs); // put the ticks back
   renderNeighbourhoods(zoneStats, meta);
   showSaved();

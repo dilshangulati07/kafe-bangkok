@@ -71,10 +71,10 @@ function reply(request, status, message) {
   }
   const page = `<!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${status < 400 ? 'Thank you' : 'Not sent'} · Kafé Bangkok</title>
+<title>${status < 400 ? 'Thank you' : 'Not sent'} · Kafé Thailand</title>
 <body style="font-family:system-ui,sans-serif;max-width:32rem;margin:4rem auto;padding:0 1rem;line-height:1.5">
 <h1>${status < 400 ? 'Thank you!' : 'Sorry, that didn’t send'}</h1>
-<p>${message}</p><p><a href="/#suggest">Back to Kafé Bangkok</a></p></body></html>`;
+<p>${message}</p><p><a href="/#suggest">Back to Kafé Thailand</a></p></body></html>`;
   return new Response(page, { status, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
 }
 
@@ -84,7 +84,7 @@ const DAILY_LIMIT = 40;
 export async function onRequestPost({ request, env }) {
   // Only this site's own form may post here.
   const origin = request.headers.get('Origin');
-  if (origin && origin !== new URL(request.url).origin) return reply(request, 403, 'Please use the form on Kafé Bangkok.');
+  if (origin && origin !== new URL(request.url).origin) return reply(request, 403, 'Please use the form on Kafé Thailand.');
   let form;
   try {
     form = await request.formData();

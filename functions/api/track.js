@@ -1,4 +1,4 @@
-// functions/api/track.js: counts what people do on Kafé Bangkok.
+// functions/api/track.js: counts what people do on Kafé Thailand.
 //
 // js/track.js sends small, anonymous events here ("someone opened café X",
 // "someone tapped the Date spot mood"). Each one becomes a row in the

@@ -154,11 +154,15 @@ export function buildFilterControls(form, meta, zones, lines) {
       </label>`)
     .join('');
 
-  // Area dropdown: "Anywhere" first, then each zone with its number of cafés
-  const zoneOptions = zones
-    .map(({ name, count }) => `<option value="${escapeHtml(name)}">${escapeHtml(name)} (${count})</option>`)
-    .join('');
-  form.elements.zone.innerHTML = `<option value="Anywhere">${escapeHtml(t('finder.anywhere'))}</option>${zoneOptions}`;
+  // Area dropdown: "Anywhere" first, then Bangkok's neighbourhoods, then the
+  // rest of Thailand, each with its number of cafés (ours + OpenStreetMap's)
+  const zoneOption = ({ name, count, osm = 0 }) => `<option value="${escapeHtml(name)}">${escapeHtml(name)} (${count + osm})</option>`;
+  const inRegion = (region) => zones.filter((zone) => (zone.region || 'bangkok') === region).map(zoneOption).join('');
+  const thailand = inRegion('thailand');
+  form.elements.zone.innerHTML = `<option value="Anywhere">${escapeHtml(t('finder.anywhere'))}</option>`
+    + (thailand
+      ? `<optgroup label="${escapeHtml(t('finder.groupBangkok'))}">${inRegion('bangkok')}</optgroup><optgroup label="${escapeHtml(t('finder.groupThailand'))}">${thailand}</optgroup>`
+      : inRegion('bangkok'));
 
   // Line dropdown: "Any line" first, then each BTS/MRT line from meta.lines
   const lineOptions = lines

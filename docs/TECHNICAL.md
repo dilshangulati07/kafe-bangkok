@@ -1,4 +1,4 @@
-# Kafé Bangkok: technical notes
+# Kafé Thailand: technical notes
 
 The detailed design and data notes behind the site. For an overview, see the [README](../README.md).
 
@@ -106,7 +106,7 @@ Nothing is saved online, and changes stay in that browser tab until you download
 - `<dialog>` for the drawer, chat and compare table, so focus handling and Escape-to-close are built in.
 - `localStorage` for filters, saved and visited cafés, and the barista's last search.
 - Google Fonts: Bricolage Grotesque (headings), Instrument Serif italic (accent words and notes), Manrope (text), and Noto Sans Thai: for the ฿ sign (a one-character file), and for all Thai text once Thai is switched on.
-- Inline SVG drawings and icons: the two floating Kafé Bangkok cups with their "K" mark, the line icons, and small illustrations. The sky, clouds and drifting background words are plain CSS.
+- Inline SVG drawings and icons: the two floating Kafé Thailand cups with their "K" mark, the line icons, and small illustrations. The sky, clouds and drifting background words are plain CSS.
 - Hosted on Cloudflare Pages, with a Pages Function saving café suggestions to a Cloudflare D1 database.
 
 ## Project structure

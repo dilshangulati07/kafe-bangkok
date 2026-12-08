@@ -192,7 +192,10 @@ function brandText(cafe) {
 }
 
 // "Silom, Sathorn & Riverside · BTS Sala Daeng" (or "no BTS/MRT within 1 km")
+const inBangkok = (cafe) => cafe.lat > 13.45 && cafe.lat < 14.1 && cafe.lng > 100.25 && cafe.lng < 100.95;
+
 function whereHtml(cafe) {
+  if (!cafe.station && !inBangkok(cafe)) return escapeHtml(cafe.zone); // no metro outside Bangkok
   const station = cafe.station
     ? escapeHtml(cafe.station)
     : `<span class="cafe-card__no-station">${escapeHtml(t('osm.noStation'))}</span>`;

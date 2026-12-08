@@ -47,13 +47,16 @@ const SERVERS = [
 // edit details: "timestamp" (when it was last changed in OpenStreetMap) is
 // what the "edited since 2022" rule reads.
 const QUERY = `
-[out:json][timeout:180];
-area["ISO3166-2"="TH-10"]["boundary"="administrative"]->.bangkok;
-(
-  node["amenity"="cafe"](area.bangkok);
-  way["amenity"="cafe"](area.bangkok);
-);
-out center meta;`;
+[out:json][timeout:900][maxsize:1073741824];
+area["ISO3166-2"~"^TH-"]["boundary"="administrative"]["admin_level"="4"]->.provinces;
+foreach.provinces->.province(
+  .province out tags;
+  (
+    node["amenity"="cafe"](area.province);
+    way["amenity"="cafe"](area.province);
+  );
+  out center meta;
+);`;
 
 const DUPLICATE_DISTANCE = 150;  // metres: same name this close = one of our cafés
 const STATION_DISTANCE = 1000;   // metres: the nearest station counts if it's this close
@@ -342,8 +345,8 @@ export function parseOpeningHours(raw) {
    So the script takes turns asking each server, waits a little between
    rounds, and keeps trying for up to RETRY_FOR. Each try is cut off after
    REQUEST_TIMEOUT, so one slow server can't use up all the time. */
-const RETRY_FOR = 5 * 60 * 1000;      // 5 minutes in all
-const REQUEST_TIMEOUT = 90 * 1000;    // a good answer takes well under a minute
+const RETRY_FOR = 40 * 60 * 1000;     // 5 minutes in all
+const REQUEST_TIMEOUT = 15 * 60 * 1000;    // a good answer takes well under a minute
 const RETRY_WAIT = 20 * 1000;         // pause between rounds
 
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -433,6 +436,26 @@ function findStation(lat, lng, stations) {
   return best;
 }
 
+// Outside Bangkok: a café close to a hand-picked city café takes that city's
+// zone ("Hua Hin" inside Prachuap Khiri Khan); any other café takes its province.
+const CITY_ZONES = { 'Chiang Mai': 'Chiang Mai', 'Chiang Rai': 'Chiang Rai', Phuket: 'Phuket', Krabi: 'Krabi' };
+const CITY_RADIUS = 8000; // metres
+function cityZone(lat, lng, cityPicked, provinceZone) {
+  let best = null;
+  let bestMetres = CITY_RADIUS;
+  for (const cafe of cityPicked) {
+    const metres = distance(lat, lng, cafe.lat, cafe.lng);
+    if (metres < bestMetres) { best = cafe.zone; bestMetres = metres; }
+  }
+  return best || CITY_ZONES[provinceZone] || provinceZone;
+}
+
+// "Chiang Mai Province" -> "Chiang Mai"; "จังหวัดน่าน" with name:en "Nan" -> "Nan"
+function provinceName(tags) {
+  const name = (tags['name:en'] || tags.name || '').replace(/\s*Province$/i, '').trim();
+  return name === 'Bangkok' ? 'Bangkok' : name;
+}
+
 // Must-have style features we can read from the tags
 function findFeatures(tags, names) {
   const features = [];
@@ -446,6 +469,10 @@ function findFeatures(tags, names) {
 function clean(raw, cafeData) {
   const { meta, cafes: handPicked } = cafeData;
   const placedHandPicked = handPicked.filter((cafe) => typeof cafe.lat === 'number');
+  // Hand-picked cafés outside Bangkok have their city as the zone ("Chiang Mai", "Hua Hin"...)
+  const cityZones = new Set(Object.values(CITY_ZONES));
+  const cityPicked = placedHandPicked.filter((cafe) => cityZones.has(cafe.zone) || cafe.lat < 13.4 || cafe.lat > 14.1 || cafe.lng < 100.2 || cafe.lng > 101);
+  const bangkokPicked = placedHandPicked.filter((cafe) => !cityPicked.includes(cafe));
 
   // Each station's line(s), taken from the hand-picked cafés at that station
   const stationLines = {};
@@ -454,7 +481,7 @@ function clean(raw, cafeData) {
   }
 
   // Why each removed café went (each counts once, under the first reason that fits)
-  const counts = { downloaded: raw.elements.length, noPlace: 0, noName: 0, generic: 0, closed: 0, old: 0, duplicate: 0, fewSigns: 0 };
+  const counts = { downloaded: raw.elements.filter((element) => element.type !== 'area').length, noPlace: 0, noName: 0, generic: 0, closed: 0, old: 0, duplicate: 0, fewSigns: 0 };
   const duplicates = [];
   const kept = [];
 
@@ -468,7 +495,18 @@ function clean(raw, cafeData) {
   const branchesInDownload = {};
   const namesInDownload = {};
 
+  // The download lists each province (an "area") followed by its cafés
+  let province = { code: 'TH-10', name: 'Bangkok' };
+  const seen = new Set();
   for (const element of raw.elements) {
+    if (element.type === 'area') {
+      const t = element.tags || {};
+      province = { code: t['ISO3166-2'] || '', name: provinceName(t) };
+      continue;
+    }
+    const key = `${element.type}${element.id}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
     const tags = element.tags || {};
     const lat = element.lat ?? element.center?.lat;
     const lng = element.lon ?? element.center?.lon;
@@ -532,7 +570,7 @@ function clean(raw, cafeData) {
       street: (tags['addr:street'] || '').split(',')[0].trim(),
       branch: (tags.branch || '').trim(),
       ...findLinks(tags),
-      zone: findZone(lat, lng, placedHandPicked),
+      zone: province.code === 'TH-10' ? findZone(lat, lng, bangkokPicked) : cityZone(lat, lng, cityPicked, province.name),
       station,
       features: findFeatures(tags, names),
       openingHoursRaw: tags.opening_hours || '',
@@ -559,7 +597,8 @@ function clean(raw, cafeData) {
   }
 
   // Lists the cafés point into by number, to keep the file small
-  const zones = [...new Set(handPicked.map((cafe) => cafe.zone))].sort().concat(OUTER_ZONE);
+  const zones = [...new Set([...handPicked.map((cafe) => cafe.zone), ...kept.map((cafe) => cafe.zone)])]
+    .filter((zone) => zone !== OUTER_ZONE).sort().concat(OUTER_ZONE);
   const stations = Object.keys(meta.stations).sort();
   const brands = Object.entries(perBrand).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([brand]) => brand);
 
@@ -587,7 +626,7 @@ function clean(raw, cafeData) {
     });
 
   const file = {
-    about: 'Cafés in Bangkok from OpenStreetMap (amenity=cafe), cleaned by tools/fetch-osm.mjs. © OpenStreetMap contributors, ODbL 1.0: https://www.openstreetmap.org/copyright',
+    about: 'Cafés across Thailand from OpenStreetMap (amenity=cafe), cleaned by tools/fetch-osm.mjs. © OpenStreetMap contributors, ODbL 1.0: https://www.openstreetmap.org/copyright',
     date: (raw.osm3s?.timestamp_osm_base || new Date().toISOString()).slice(0, 10),
     checked: counts.downloaded, // how many cafés OpenStreetMap had (the stats say "N of M")
     zones,

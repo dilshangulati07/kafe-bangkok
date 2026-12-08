@@ -1,4 +1,4 @@
-# Netlify settings for Kafé Bangkok.
+# Netlify settings for Kafé Thailand.
 # It's a plain static site: there's no build command, and Netlify serves
 # the files straight from this folder.
 [build]
