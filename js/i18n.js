@@ -53,7 +53,7 @@ const en = {
   'hero.city': 'Bangkok',
   'hero.title': 'Find your café in Bangkok and beyond, <em>today</em>.',
   'hero.cups': 'Two Kafé Thailand cups: an iced coffee with a straw, and a navy hot cup with a lid',
-  'hero.lead': "Pick a mood and a part of town, and we'll match you with a café: a garden in Ari, a quiet desk in Thonglor, a seat by the river in Thonburi, or the must-go spots in Chiang Mai, Phuket, Hua Hin, Pattaya, Chiang Rai and Krabi.",
+  'hero.lead': "Pick a mood and a part of town, and we'll match you with a café: a garden in Ari, a quiet desk in Thonglor, a seat by the river in Thonburi, or the must-go spots from Chiang Mai to Koh Samui and Hat Yai.",
   'hero.find': 'Find my café',
   'hero.ask': 'Ask the barista',
   'hero.openLate': 'Open late right now',
@@ -496,7 +496,7 @@ const th = {
   // ⁠ is an invisible "word joiner": it stops the line breaking inside ที่ใช่ ("the right one")
   'hero.title': 'หาคาเฟ่ที่⁠ใช่ทั่วไทยสำหรับ<em>วันนี้</em>',
   'hero.cups': 'แก้วกาแฟ Kafé Thailand สองใบ: กาแฟเย็นพร้อมหลอด และแก้วกาแฟร้อนสีกรมท่าพร้อมฝา',
-  'hero.lead': 'เลือกบรรยากาศและย่านที่อยากไป แล้วเราจะจับคู่คาเฟ่ให้ ไม่ว่าจะเป็นสวนสวยในอารีย์ มุมนั่งทำงานเงียบ ๆ ในทองหล่อ ที่นั่งริมแม่น้ำฝั่งธนฯ หรือคาเฟ่ห้ามพลาดในเชียงใหม่ ภูเก็ต หัวหิน พัทยา เชียงราย และกระบี่',
+  'hero.lead': 'เลือกบรรยากาศและย่านที่อยากไป แล้วเราจะจับคู่คาเฟ่ให้ ไม่ว่าจะเป็นสวนสวยในอารีย์ มุมนั่งทำงานเงียบ ๆ ในทองหล่อ ที่นั่งริมแม่น้ำฝั่งธนฯ หรือคาเฟ่ห้ามพลาดตั้งแต่เชียงใหม่ถึงเกาะสมุยและหาดใหญ่',
   'hero.find': 'หาคาเฟ่ให้ฉัน',
   'hero.ask': 'ถามบาริสต้า',
   'hero.openLate': 'ร้านที่เปิดดึกตอนนี้',

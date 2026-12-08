@@ -2,7 +2,7 @@
   "meta": {
     "name": "Kafé Thailand café data",
     "compiled": "2026-11-06",
-    "count": 187,
+    "count": 197,
     "moods": {
       "date": "Date spot",
       "green": "Green escape",
@@ -168,7 +168,7 @@
       "2": "฿฿ mid-range",
       "3": "฿฿฿ pricier"
     },
-    "note": "Compiled from public 2026 café guides (see each café's sources). Descriptions are original summaries. Hours and prices change: check each café before marking verified:true. Cafés outside Bangkok (Chiang Mai, Phuket, Hua Hin, Pattaya, Chiang Rai, Krabi) were added on 9 December 2026 from the public café guides in each café's sources; their locations come from OpenStreetMap via Nominatim (© OpenStreetMap contributors, ODbL).",
+    "note": "Compiled from public 2026 café guides (see each café's sources). Descriptions are original summaries. Hours and prices change: check each café before marking verified:true. Cafés outside Bangkok (Chiang Mai, Phuket, Hua Hin, Pattaya, Chiang Rai, Krabi, Kanchanaburi, Ayutthaya, Koh Samui, Khon Kaen, Udon Thani, Hat Yai) were added on 9 December 2026 from the public café guides in each café's sources; their locations come from OpenStreetMap via Nominatim (© OpenStreetMap contributors, ODbL).",
     "locations": "lat/lng checked 9 November 2026 from OpenStreetMap (© OpenStreetMap contributors, ODbL) and Wongnai listings; cafés inside a mall or hotel use the building. null = no reliable location found (cafés without one were removed on 9 November 2026). Station positions (meta.stations) from OpenStreetMap, 9 November 2026. Cafés added from new-cafes.json use their Wongnai listing pin or, where Wongnai had none (or an old address), their Time Out Bangkok venue pin."
   },
   "cafes": [
@@ -7043,6 +7043,270 @@
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%208.98%20Ao%20Nang%20Krabi",
       "sources": [
         "https://wanderlog.com/list/geoCategory/291046/cafes"
+      ],
+      "verified": false
+    },
+    {
+      "id": "the-village-farm-to-cafe",
+      "name": "The Village Farm To Cafe",
+      "area": "Sai Yok road",
+      "zone": "Kanchanaburi",
+      "station": "",
+      "line": [],
+      "lat": 14.04872,
+      "lng": 99.43887,
+      "price": 2,
+      "moods": [
+        "green",
+        "aesthetic"
+      ],
+      "features": [
+        "garden",
+        "outdoor",
+        "view"
+      ],
+      "description": "A huge farm café on the road to Sai Yok, with fields, animals and open-air seating; a classic stop on the way west.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Village%20Farm%20To%20Cafe%20Kanchanaburi",
+      "sources": [
+        "https://www.riverkwairesotel.net/kanchanaburi-blog/luxury-cafes-kanchanaburi-2026/"
+      ],
+      "verified": false
+    },
+    {
+      "id": "the-summer-house",
+      "name": "The Summer House",
+      "area": "Chao Phraya riverside",
+      "zone": "Ayutthaya",
+      "station": "",
+      "line": [],
+      "lat": 14.32495,
+      "lng": 100.57476,
+      "price": 2,
+      "moods": [
+        "date",
+        "green"
+      ],
+      "features": [
+        "river",
+        "view"
+      ],
+      "description": "A family holiday home on the Chao Phraya turned into a Scandinavian-style riverside café, also serving local dishes.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Summer%20House%20Ayutthaya",
+      "sources": [
+        "https://bk.asia-city.com/node/106148"
+      ],
+      "verified": false
+    },
+    {
+      "id": "sala-ayutthaya",
+      "name": "Sala Ayutthaya",
+      "area": "Riverside, opposite Wat Phutthaisawan",
+      "zone": "Ayutthaya",
+      "station": "",
+      "line": [],
+      "lat": 14.34128,
+      "lng": 100.55819,
+      "price": 3,
+      "moods": [
+        "date",
+        "aesthetic"
+      ],
+      "features": [
+        "river",
+        "view"
+      ],
+      "description": "A boutique hotel café on the river with the prang of Wat Phutthaisawan across the water; book an edge table for sunset.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sala%20Ayutthaya%20Ayutthaya",
+      "sources": [
+        "https://app.wanderlog.com/place/details/1964160"
+      ],
+      "verified": false
+    },
+    {
+      "id": "busaba-cafe-bake-lab",
+      "name": "Busaba Cafe & Bake Lab",
+      "area": "Old city",
+      "zone": "Ayutthaya",
+      "station": "",
+      "line": [],
+      "lat": 14.35721,
+      "lng": 100.56885,
+      "price": 2,
+      "moods": [
+        "aesthetic"
+      ],
+      "features": [
+        "dessert"
+      ],
+      "description": "A stylish bakery café in the old city known for croissants and cakes.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Busaba%20Cafe%20%26%20Bake%20Lab%20Ayutthaya",
+      "sources": [
+        "https://www.lemon8-app.com/discover/ค่าเฟ่อยุธยา?region=th"
+      ],
+      "verified": false
+    },
+    {
+      "id": "vikasa-life-cafe",
+      "name": "Vikasa Life Cafe",
+      "area": "Lamai",
+      "zone": "Koh Samui",
+      "station": "",
+      "line": [],
+      "lat": 9.48431,
+      "lng": 100.06688,
+      "price": 2,
+      "moods": [
+        "green",
+        "date"
+      ],
+      "features": [
+        "view",
+        "brunch"
+      ],
+      "description": "A healthy café on the cliffs above Lamai with some of the best sea views on the island.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Vikasa%20Life%20Cafe%20Koh%20Samui",
+      "sources": [
+        "https://thethaiger.com/guides/best-of/the-best-cafes-in-koh-samui-you-need-to-visit-in-2022"
+      ],
+      "verified": false
+    },
+    {
+      "id": "about-cafe",
+      "name": "About Cafe'",
+      "area": "Maenam",
+      "zone": "Koh Samui",
+      "station": "",
+      "line": [],
+      "lat": 9.57079,
+      "lng": 99.99724,
+      "price": 2,
+      "moods": [
+        "work"
+      ],
+      "features": [
+        "brunch",
+        "specialty"
+      ],
+      "description": "A popular all-day café in Maenam on the north coast, regularly listed among the island's best.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=About%20Cafe%27%20Koh%20Samui",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/282590"
+      ],
+      "verified": false
+    },
+    {
+      "id": "11am-cafe-and-space",
+      "name": "11AM Cafe and Space",
+      "area": "Sila",
+      "zone": "Khon Kaen",
+      "station": "",
+      "line": [],
+      "lat": 16.45696,
+      "lng": 102.87511,
+      "price": 2,
+      "moods": [
+        "aesthetic",
+        "work"
+      ],
+      "features": [
+        "specialty"
+      ],
+      "description": "One of Khon Kaen's best-loved specialty cafés, with a bright, roomy space.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=11AM%20Cafe%20and%20Space%20Khon%20Kaen",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/291254"
+      ],
+      "verified": false
+    },
+    {
+      "id": "option-coffee-bar",
+      "name": "Option Coffee Bar",
+      "area": "City centre",
+      "zone": "Udon Thani",
+      "station": "",
+      "line": [],
+      "lat": 17.41608,
+      "lng": 102.79148,
+      "price": 2,
+      "moods": [
+        "work"
+      ],
+      "features": [
+        "specialty"
+      ],
+      "description": "A specialty coffee bar in central Udon Thani, among the city's top-rated cafés.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Option%20Coffee%20Bar%20Udon%20Thani",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/291255"
+      ],
+      "verified": false
+    },
+    {
+      "id": "beyond-cafe",
+      "name": "Beyond Cafe",
+      "area": "City centre",
+      "zone": "Udon Thani",
+      "station": "",
+      "line": [],
+      "lat": 17.41995,
+      "lng": 102.78492,
+      "price": 2,
+      "moods": [
+        "aesthetic",
+        "date"
+      ],
+      "features": [
+        "dessert"
+      ],
+      "description": "A popular café for coffee, creative desserts and cold drinks.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Beyond%20Cafe%20Udon%20Thani",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/291255"
+      ],
+      "verified": false
+    },
+    {
+      "id": "foresto-cafe",
+      "name": "Foresto Cafe'",
+      "area": "Ban Nakuan",
+      "zone": "Hat Yai",
+      "station": "",
+      "line": [],
+      "lat": 6.99557,
+      "lng": 100.46031,
+      "price": 2,
+      "moods": [
+        "green",
+        "aesthetic"
+      ],
+      "features": [
+        "garden",
+        "outdoor"
+      ],
+      "description": "A forest-themed café just outside Hat Yai, one of the city's favourites.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Foresto%20Cafe%27%20Hat%20Yai",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/282743/cafes"
       ],
       "verified": false
     }

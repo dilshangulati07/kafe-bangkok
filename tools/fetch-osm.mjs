@@ -438,7 +438,7 @@ function findStation(lat, lng, stations) {
 
 // Outside Bangkok: a café close to a hand-picked city café takes that city's
 // zone ("Hua Hin" inside Prachuap Khiri Khan); any other café takes its province.
-const CITY_ZONES = { 'Chiang Mai': 'Chiang Mai', 'Chiang Rai': 'Chiang Rai', Phuket: 'Phuket', Krabi: 'Krabi' };
+const CITY_ZONES = { 'Chiang Mai': 'Chiang Mai', 'Chiang Rai': 'Chiang Rai', Phuket: 'Phuket', Krabi: 'Krabi', Kanchanaburi: 'Kanchanaburi', 'Khon Kaen': 'Khon Kaen', 'Udon Thani': 'Udon Thani' };
 const CITY_RADIUS = 8000; // metres
 function cityZone(lat, lng, cityPicked, provinceZone) {
   let best = null;
