@@ -138,6 +138,30 @@ function allZoneList(stats) {
   return list.sort((a, b) => a.name.localeCompare(b.name));
 }
 
+// Thai Trips ad: for a place outside Bangkok, how to get there.
+// Zone name -> Thai Trips place id ("Hua Hin" is in Prachuap Khiri Khan, and so on)
+const TRIPS_PLACE = {
+  'Hua Hin': 'prachuap-khiri-khan', Pattaya: 'chonburi', 'Chon Buri': 'chonburi', 'Koh Samui': 'surat-thani',
+  'Hat Yai': 'songkhla', 'Phra Nakhon Si Ayutthaya': 'ayutthaya', 'Phang-nga': 'phang-nga', 'Nakhon Ratchasima': 'nakhon-ratchasima',
+};
+const tripsPlace = (zone) => TRIPS_PLACE[zone] || zone.toLowerCase().replace(/\s+/g, '').replace(/[^a-z]/g, '').replace(/^(.*)$/, (id) => TRIPS_IDS[id] || '');
+const TRIPS_IDS = Object.fromEntries(['nonthaburi', 'pathum-thani', 'samut-prakan', 'samut-sakhon', 'nakhon-pathom', 'samut-songkhram', 'ayutthaya', 'ang-thong', 'lopburi', 'sing-buri', 'chai-nat', 'saraburi', 'nakhon-nayok', 'suphan-buri', 'uthai-thani', 'nakhon-sawan', 'kamphaeng-phet', 'phichit', 'phitsanulok', 'phetchabun', 'sukhothai', 'tak', 'uttaradit', 'phrae', 'nan', 'lampang', 'lamphun', 'chiang-mai', 'chiang-rai', 'phayao', 'mae-hong-son', 'nakhon-ratchasima', 'chaiyaphum', 'buriram', 'surin', 'sisaket', 'ubon-ratchathani', 'yasothon', 'amnat-charoen', 'roi-et', 'maha-sarakham', 'kalasin', 'khon-kaen', 'udon-thani', 'nong-khai', 'nong-bua-lamphu', 'loei', 'bueng-kan', 'sakon-nakhon', 'nakhon-phanom', 'mukdahan', 'chachoengsao', 'prachinburi', 'sa-kaeo', 'chonburi', 'rayong', 'chanthaburi', 'trat', 'kanchanaburi', 'ratchaburi', 'phetchaburi', 'prachuap-khiri-khan', 'chumphon', 'ranong', 'surat-thani', 'phang-nga', 'phuket', 'krabi', 'nakhon-si-thammarat', 'trang', 'phatthalung', 'satun', 'songkhla', 'pattani', 'yala', 'narathiwat'].map((id) => [id.replace(/-/g, ''), id]));
+
+function updateTripsAd() {
+  const box = document.getElementById('trips-ad');
+  if (!box) return;
+  const zone = prefs.zone;
+  const region = (meta.areas || {})[zone]?.region;
+  const id = zone !== 'Anywhere' && region === 'thailand' ? tripsPlace(zone) : '';
+  if (!id || ['nonthaburi', 'pathum-thani', 'samut-prakan'].includes(id)) { box.hidden = true; return; }
+  box.innerHTML = `
+    <span class="trips-ad__badge">${escapeHtml(t('trips.badge'))}</span>
+    <svg class="trips-ad__logo" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#10352E"/><path d="M7 23h22" stroke="#FFD27A" stroke-width="2.4" stroke-linecap="round"/><circle cx="11" cy="23" r="3.2" fill="#F6B42C"/><circle cx="25" cy="23" r="3.2" fill="#E2466A"/><path d="M11 23c0-9 14-9 14 0" fill="none" stroke="#FFF" stroke-width="2" stroke-dasharray="2.4 2.6"/></svg>
+    <div><p class="trips-ad__title">${escapeHtml(t('trips.title', { zone }))}</p><p class="trips-ad__text">${escapeHtml(t('trips.text'))}</p></div>
+    <a class="trips-ad__cta" href="https://thai-trips.pages.dev/#from=bangkok&to=${id}" rel="noopener">${escapeHtml(t('trips.cta'))}</a>`;
+  box.hidden = false;
+}
+
 // A zone with no hand-picked cafés: its OpenStreetMap cafés are the results
 const onlyOsmZone = (zone) => zone !== 'Anywhere' && !zoneStats.some((stat) => stat.name === zone);
 
@@ -616,6 +640,7 @@ function update() {
     needOsm().catch(() => {});
   }
   updateOsm();
+  updateTripsAd();
   // The map also shows when only OpenStreetMap cafés fit (say, a search for "Starbucks")
   const osmOnMap = osmState === 'ready' ? osmResults.length : 0;
   applyResultsView(view, currentResults.length, osmOnMap);
