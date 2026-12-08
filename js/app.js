@@ -275,6 +275,8 @@ function generalTips() {
 //   title: "No cafés match Open late / 24h + Garden"
 //   text:  "Try removing one: Garden (4 cafés) or Open late / 24h (2 cafés)."
 function emptyMessage() {
+  // A province we haven't hand-picked yet: point at its OpenStreetMap cafés below
+  if (onlyOsmZone(prefs.zone)) return { title: t('empty.osmTitle', { zone: prefs.zone }), text: t('empty.osmText') };
   const general = { title: t('empty.title'), text: generalTips() };
   // No must-haves ticked, or nothing fits even without them (the area,
   // price or search rule everything out): the general advice

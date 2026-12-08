@@ -115,6 +115,8 @@ const en = {
 
   // Empty state
   'empty.title': 'No café fits all of that',
+  'empty.osmTitle': 'No hand-picked cafés in {zone} yet',
+  'empty.osmText': 'Below are the cafés OpenStreetMap lists there, with opening hours, phone numbers and map links.',
   'empty.text': 'Try another area, a higher price or a shorter search, or switch off “Near BTS/MRT”.',
   'empty.clear': 'Clear filters',
   'empty.tipArea': 'another area',
@@ -554,6 +556,8 @@ const th = {
   cafes: ({ n }) => `${num(n)} ร้าน`,
 
   'empty.title': 'ไม่มีคาเฟ่ที่ตรงกับทุกข้อ',
+  'empty.osmTitle': 'ยังไม่มีคาเฟ่ที่เราคัดเองใน{zone}',
+  'empty.osmText': 'ด้านล่างคือคาเฟ่จาก OpenStreetMap ในพื้นที่นี้ พร้อมเวลาเปิด เบอร์โทร และลิงก์แผนที่',
   'empty.text': 'ลองเปลี่ยนย่าน เพิ่มงบ หรือพิมพ์คำค้นให้สั้นลง หรือปิด “ใกล้ BTS/MRT”',
   'empty.clear': 'ล้างตัวกรอง',
   'empty.tipArea': 'เปลี่ยนย่าน',

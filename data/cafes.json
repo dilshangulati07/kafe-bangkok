@@ -169,7 +169,353 @@
       "3": "฿฿฿ pricier"
     },
     "note": "Compiled from public 2026 café guides (see each café's sources). Descriptions are original summaries. Hours and prices change: check each café before marking verified:true. Cafés outside Bangkok (Chiang Mai, Phuket, Hua Hin, Pattaya, Chiang Rai, Krabi, Kanchanaburi, Ayutthaya, Koh Samui, Khon Kaen, Udon Thani, Hat Yai) were added on 9 December 2026 from the public café guides in each café's sources; their locations come from OpenStreetMap via Nominatim (© OpenStreetMap contributors, ODbL).",
-    "locations": "lat/lng checked 9 November 2026 from OpenStreetMap (© OpenStreetMap contributors, ODbL) and Wongnai listings; cafés inside a mall or hotel use the building. null = no reliable location found (cafés without one were removed on 9 November 2026). Station positions (meta.stations) from OpenStreetMap, 9 November 2026. Cafés added from new-cafes.json use their Wongnai listing pin or, where Wongnai had none (or an old address), their Time Out Bangkok venue pin."
+    "locations": "lat/lng checked 9 November 2026 from OpenStreetMap (© OpenStreetMap contributors, ODbL) and Wongnai listings; cafés inside a mall or hotel use the building. null = no reliable location found (cafés without one were removed on 9 November 2026). Station positions (meta.stations) from OpenStreetMap, 9 November 2026. Cafés added from new-cafes.json use their Wongnai listing pin or, where Wongnai had none (or an old address), their Time Out Bangkok venue pin.",
+    "areas": {
+      "Amnat Charoen": {
+        "osm": 1,
+        "region": "thailand"
+      },
+      "Ang Thong": {
+        "osm": 4,
+        "region": "thailand"
+      },
+      "Ari & Phaya Thai": {
+        "osm": 17,
+        "region": "bangkok"
+      },
+      "Ayutthaya": {
+        "osm": 14,
+        "region": "thailand"
+      },
+      "Bueng Kan": {
+        "osm": 4,
+        "region": "thailand"
+      },
+      "Buri Ram": {
+        "osm": 6,
+        "region": "thailand"
+      },
+      "Chachoengsao": {
+        "osm": 8,
+        "region": "thailand"
+      },
+      "Chai Nat": {
+        "osm": 2,
+        "region": "thailand"
+      },
+      "Chaiyaphum": {
+        "osm": 1,
+        "region": "thailand"
+      },
+      "Chanthaburi": {
+        "osm": 19,
+        "region": "thailand"
+      },
+      "Chiang Mai": {
+        "osm": 238,
+        "region": "thailand"
+      },
+      "Chiang Rai": {
+        "osm": 54,
+        "region": "thailand"
+      },
+      "Chon Buri": {
+        "osm": 47,
+        "region": "thailand"
+      },
+      "Chumphon": {
+        "osm": 10,
+        "region": "thailand"
+      },
+      "Hat Yai": {
+        "osm": 10,
+        "region": "thailand"
+      },
+      "Hua Hin": {
+        "osm": 24,
+        "region": "thailand"
+      },
+      "Kalasin": {
+        "osm": 3,
+        "region": "thailand"
+      },
+      "Kamphaeng Phet": {
+        "osm": 14,
+        "region": "thailand"
+      },
+      "Kanchanaburi": {
+        "osm": 1,
+        "region": "thailand"
+      },
+      "Khon Kaen": {
+        "osm": 18,
+        "region": "thailand"
+      },
+      "Koh Samui": {
+        "osm": 29,
+        "region": "thailand"
+      },
+      "Krabi": {
+        "osm": 36,
+        "region": "thailand"
+      },
+      "Lampang": {
+        "osm": 15,
+        "region": "thailand"
+      },
+      "Lamphun": {
+        "osm": 8,
+        "region": "thailand"
+      },
+      "Lat Phrao & North": {
+        "osm": 46,
+        "region": "bangkok"
+      },
+      "Loei": {
+        "osm": 8,
+        "region": "thailand"
+      },
+      "Lop Buri": {
+        "osm": 6,
+        "region": "thailand"
+      },
+      "Mae Hong Son": {
+        "osm": 11,
+        "region": "thailand"
+      },
+      "Maha Sarakham": {
+        "osm": 7,
+        "region": "thailand"
+      },
+      "Mukdahan": {
+        "osm": 1,
+        "region": "thailand"
+      },
+      "Nakhon Nayok": {
+        "osm": 1,
+        "region": "thailand"
+      },
+      "Nakhon Pathom": {
+        "osm": 11,
+        "region": "thailand"
+      },
+      "Nakhon Phanom": {
+        "osm": 9,
+        "region": "thailand"
+      },
+      "Nakhon Ratchasima": {
+        "osm": 80,
+        "region": "thailand"
+      },
+      "Nakhon Sawan": {
+        "osm": 7,
+        "region": "thailand"
+      },
+      "Nakhon Si Thammarat": {
+        "osm": 7,
+        "region": "thailand"
+      },
+      "Nan": {
+        "osm": 6,
+        "region": "thailand"
+      },
+      "Narathiwat": {
+        "osm": 7,
+        "region": "thailand"
+      },
+      "Nong Bua Lam Phu": {
+        "osm": 4,
+        "region": "thailand"
+      },
+      "Nong Khai": {
+        "osm": 12,
+        "region": "thailand"
+      },
+      "Nonthaburi": {
+        "osm": 27,
+        "region": "bangkok"
+      },
+      "Old Town & Chinatown": {
+        "osm": 68,
+        "region": "bangkok"
+      },
+      "On Nut & Bang Na": {
+        "osm": 25,
+        "region": "bangkok"
+      },
+      "Outer Bangkok": {
+        "osm": 69,
+        "region": "bangkok"
+      },
+      "Pathum Thani": {
+        "osm": 17,
+        "region": "bangkok"
+      },
+      "Pattani": {
+        "osm": 7,
+        "region": "thailand"
+      },
+      "Pattaya": {
+        "osm": 59,
+        "region": "thailand"
+      },
+      "Phang-nga": {
+        "osm": 9,
+        "region": "thailand"
+      },
+      "Phatthalung": {
+        "osm": 5,
+        "region": "thailand"
+      },
+      "Phayao": {
+        "osm": 7,
+        "region": "thailand"
+      },
+      "Phetchabun": {
+        "osm": 9,
+        "region": "thailand"
+      },
+      "Phetchaburi": {
+        "osm": 12,
+        "region": "thailand"
+      },
+      "Phichit": {
+        "osm": 3,
+        "region": "thailand"
+      },
+      "Phitsanulok": {
+        "osm": 24,
+        "region": "thailand"
+      },
+      "Phra Nakhon Si Ayutthaya": {
+        "osm": 2,
+        "region": "thailand"
+      },
+      "Phrae": {
+        "osm": 6,
+        "region": "thailand"
+      },
+      "Phuket": {
+        "osm": 146,
+        "region": "thailand"
+      },
+      "Prachuap Khiri Khan": {
+        "osm": 11,
+        "region": "thailand"
+      },
+      "Ranong": {
+        "osm": 7,
+        "region": "thailand"
+      },
+      "Ratchaburi": {
+        "osm": 6,
+        "region": "thailand"
+      },
+      "Rayong": {
+        "osm": 22,
+        "region": "thailand"
+      },
+      "Roi Et": {
+        "osm": 7,
+        "region": "thailand"
+      },
+      "Sakon Nakhon": {
+        "osm": 4,
+        "region": "thailand"
+      },
+      "Samut Prakan": {
+        "osm": 35,
+        "region": "bangkok"
+      },
+      "Samut Sakhon": {
+        "osm": 6,
+        "region": "bangkok"
+      },
+      "Samut Songkhram": {
+        "osm": 5,
+        "region": "thailand"
+      },
+      "Saraburi": {
+        "osm": 13,
+        "region": "thailand"
+      },
+      "Satun": {
+        "osm": 2,
+        "region": "thailand"
+      },
+      "Si Sa Ket": {
+        "osm": 8,
+        "region": "thailand"
+      },
+      "Siam & Central": {
+        "osm": 58,
+        "region": "bangkok"
+      },
+      "Silom, Sathorn & Riverside": {
+        "osm": 67,
+        "region": "bangkok"
+      },
+      "Songkhla": {
+        "osm": 8,
+        "region": "thailand"
+      },
+      "Sukhothai": {
+        "osm": 10,
+        "region": "thailand"
+      },
+      "Sukhumvit (Asok to Phrom Phong)": {
+        "osm": 43,
+        "region": "bangkok"
+      },
+      "Suphan Buri": {
+        "osm": 7,
+        "region": "thailand"
+      },
+      "Surat Thani": {
+        "osm": 58,
+        "region": "thailand"
+      },
+      "Surin": {
+        "osm": 5,
+        "region": "thailand"
+      },
+      "Tak": {
+        "osm": 12,
+        "region": "thailand"
+      },
+      "Thonburi & Bang Kachao": {
+        "osm": 20,
+        "region": "bangkok"
+      },
+      "Thonglor, Ekkamai & Phra Khanong": {
+        "osm": 58,
+        "region": "bangkok"
+      },
+      "Trang": {
+        "osm": 7,
+        "region": "thailand"
+      },
+      "Trat": {
+        "osm": 10,
+        "region": "thailand"
+      },
+      "Ubon Ratchathani": {
+        "osm": 17,
+        "region": "thailand"
+      },
+      "Udon Thani": {
+        "osm": 19,
+        "region": "thailand"
+      },
+      "Uttaradit": {
+        "osm": 2,
+        "region": "thailand"
+      },
+      "Yala": {
+        "osm": 13,
+        "region": "thailand"
+      }
+    }
   },
   "cafes": [
     {

@@ -466,7 +466,7 @@ function findFeatures(tags, names) {
   return features;
 }
 
-function clean(raw, cafeData) {
+export function clean(raw, cafeData) {
   const { meta, cafes: handPicked } = cafeData;
   const placedHandPicked = handPicked.filter((cafe) => typeof cafe.lat === 'number');
   // Hand-picked cafés outside Bangkok have their city as the zone ("Chiang Mai", "Hua Hin"...)
@@ -552,7 +552,8 @@ function clean(raw, cafeData) {
       continue;
     }
 
-    if (trustSigns(tags, brand).length < MIN_SIGNS) {
+    // Rows checked in the browser already passed this rule (see tools/import-thailand.mjs)
+    if (!element.prefiltered && trustSigns(tags, brand).length < MIN_SIGNS) {
       counts.fewSigns += 1;
       continue;
     }
