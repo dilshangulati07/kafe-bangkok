@@ -1,8 +1,8 @@
 {
   "meta": {
-    "name": "Kafé Bangkok café data",
+    "name": "Kafé Thailand café data",
     "compiled": "2026-11-06",
-    "count": 160,
+    "count": 187,
     "moods": {
       "date": "Date spot",
       "green": "Green escape",
@@ -168,7 +168,7 @@
       "2": "฿฿ mid-range",
       "3": "฿฿฿ pricier"
     },
-    "note": "Compiled from public 2026 café guides (see each café's sources). Descriptions are original summaries. Hours and prices change: check each café before marking verified:true.",
+    "note": "Compiled from public 2026 café guides (see each café's sources). Descriptions are original summaries. Hours and prices change: check each café before marking verified:true. Cafés outside Bangkok (Chiang Mai, Phuket, Hua Hin, Pattaya, Chiang Rai, Krabi) were added on 9 December 2026 from the public café guides in each café's sources; their locations come from OpenStreetMap via Nominatim (© OpenStreetMap contributors, ODbL).",
     "locations": "lat/lng checked 9 November 2026 from OpenStreetMap (© OpenStreetMap contributors, ODbL) and Wongnai listings; cafés inside a mall or hotel use the building. null = no reliable location found (cafés without one were removed on 9 November 2026). Station positions (meta.stations) from OpenStreetMap, 9 November 2026. Cafés added from new-cafes.json use their Wongnai listing pin or, where Wongnai had none (or an old address), their Time Out Bangkok venue pin."
   },
   "cafes": [
@@ -6339,6 +6339,710 @@
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fathom%20Bookspace%20Bangkok",
       "sources": [
         "https://www.timeout.com/bangkok/shopping/best-bookstores"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ristr8to-original",
+      "name": "Ristr8to Original",
+      "area": "Nimmanhaemin",
+      "zone": "Chiang Mai",
+      "station": "",
+      "line": [],
+      "lat": 18.7991,
+      "lng": 98.96722,
+      "price": 2,
+      "moods": [
+        "work",
+        "aesthetic"
+      ],
+      "features": [
+        "specialty"
+      ],
+      "description": "One of the cafés that started Chiang Mai's specialty coffee scene: a small espresso bar on Nimman Road known for its latte art.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ristr8to%20Original%20Chiang%20Mai",
+      "sources": [
+        "https://grantourismotravels.com/best-chiang-mai-cafes/",
+        "https://thethaiger.com/guides/top-10-cafes-in-chiang-mai"
+      ],
+      "verified": false
+    },
+    {
+      "id": "akha-ama-coffee",
+      "name": "Akha Ama Coffee",
+      "area": "Old City",
+      "zone": "Chiang Mai",
+      "station": "",
+      "line": [],
+      "lat": 18.79403,
+      "lng": 98.99256,
+      "price": 1,
+      "moods": [
+        "work",
+        "budget"
+      ],
+      "features": [
+        "specialty"
+      ],
+      "description": "Coffee grown by an Akha hill-tribe community and roasted for its own cafés; the Old City branch is a calm place to try northern Thai beans.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akha%20Ama%20Coffee%20Chiang%20Mai",
+      "sources": [
+        "https://grantourismotravels.com/best-chiang-mai-cafes/"
+      ],
+      "verified": false
+    },
+    {
+      "id": "graph-cafe",
+      "name": "Graph Café",
+      "area": "Old City",
+      "zone": "Chiang Mai",
+      "station": "",
+      "line": [],
+      "lat": 18.79158,
+      "lng": 98.99156,
+      "price": 2,
+      "moods": [
+        "aesthetic",
+        "date"
+      ],
+      "features": [
+        "specialty"
+      ],
+      "description": "A tiny, dark-toned espresso bar inside the old city walls, famous for creative signature drinks.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Graph%20Caf%C3%A9%20Chiang%20Mai",
+      "sources": [
+        "https://grantourismotravels.com/best-chiang-mai-cafes/"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ponganes-coffee-roasters",
+      "name": "Ponganes Coffee Roasters",
+      "area": "Old City",
+      "zone": "Chiang Mai",
+      "station": "",
+      "line": [],
+      "lat": 18.79067,
+      "lng": 98.98424,
+      "price": 2,
+      "moods": [
+        "work"
+      ],
+      "features": [
+        "specialty"
+      ],
+      "description": "A long-running roastery in the Old City that serves single-origin coffee brewed with care.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ponganes%20Coffee%20Roasters%20Chiang%20Mai",
+      "sources": [
+        "https://grantourismotravels.com/best-chiang-mai-cafes/"
+      ],
+      "verified": false
+    },
+    {
+      "id": "free-bird-cafe",
+      "name": "Free Bird Cafe",
+      "area": "Old City",
+      "zone": "Chiang Mai",
+      "station": "",
+      "line": [],
+      "lat": 18.79412,
+      "lng": 98.97215,
+      "price": 1,
+      "moods": [
+        "budget",
+        "green"
+      ],
+      "features": [
+        "brunch",
+        "garden"
+      ],
+      "description": "A relaxed vegan café with a thrift shop, popular for breakfast and its garden seating.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Free%20Bird%20Cafe%20Chiang%20Mai",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/283199/cafes"
+      ],
+      "verified": false
+    },
+    {
+      "id": "baan-kang-wat",
+      "name": "Baan Kang Wat",
+      "area": "Suthep",
+      "zone": "Chiang Mai",
+      "station": "",
+      "line": [],
+      "lat": 18.77675,
+      "lng": 98.94826,
+      "price": 1,
+      "moods": [
+        "green",
+        "aesthetic"
+      ],
+      "features": [
+        "garden",
+        "outdoor"
+      ],
+      "description": "An artists' village near Wat Umong with small cafés, craft studios and shaded paths, at the foot of Doi Suthep.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Baan%20Kang%20Wat%20Chiang%20Mai",
+      "sources": [
+        "https://au.trip.com/moments/detail/thapae-2134983-130037042"
+      ],
+      "verified": false
+    },
+    {
+      "id": "the-baristro-at-ping-river",
+      "name": "The Baristro at Ping River",
+      "area": "Ping River",
+      "zone": "Chiang Mai",
+      "station": "",
+      "line": [],
+      "lat": 18.81603,
+      "lng": 99.00016,
+      "price": 2,
+      "moods": [
+        "date",
+        "aesthetic"
+      ],
+      "features": [
+        "river",
+        "view",
+        "specialty"
+      ],
+      "description": "A minimalist café on the Ping River with seats facing the water.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Baristro%20at%20Ping%20River%20Chiang%20Mai",
+      "sources": [
+        "https://au.trip.com/moments/detail/thapae-2134983-130037042"
+      ],
+      "verified": false
+    },
+    {
+      "id": "transit-number-8",
+      "name": "Transit Number 8",
+      "area": "Nimmanhaemin",
+      "zone": "Chiang Mai",
+      "station": "",
+      "line": [],
+      "lat": 18.78722,
+      "lng": 98.96028,
+      "price": 2,
+      "moods": [
+        "aesthetic"
+      ],
+      "features": [
+        "specialty"
+      ],
+      "description": "A Japanese-inspired coffee shop known for its striking modern architecture.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Transit%20Number%208%20Chiang%20Mai",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/17064"
+      ],
+      "verified": false
+    },
+    {
+      "id": "campus-coffee-roasters",
+      "name": "Campus Coffee Roasters",
+      "area": "Patong",
+      "zone": "Phuket",
+      "station": "",
+      "line": [],
+      "lat": 7.8891,
+      "lng": 98.30058,
+      "price": 2,
+      "moods": [
+        "work"
+      ],
+      "features": [
+        "specialty",
+        "wifi"
+      ],
+      "description": "A specialty roaster with its own beans, regularly named among the island's best cafés.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Campus%20Coffee%20Roasters%20Phuket",
+      "sources": [
+        "https://www.thaiholidayguide.com/best-cafes-phuket/",
+        "https://pickyourtrail.com/tourism/thailand/best-cafes-in-phuket"
+      ],
+      "verified": false
+    },
+    {
+      "id": "graph-coffee-co",
+      "name": "Graph Coffee Co.",
+      "area": "Phuket Old Town",
+      "zone": "Phuket",
+      "station": "",
+      "line": [],
+      "lat": 7.88367,
+      "lng": 98.39061,
+      "price": 2,
+      "moods": [
+        "aesthetic",
+        "work"
+      ],
+      "features": [
+        "specialty"
+      ],
+      "description": "The Phuket branch of Chiang Mai's Graph, in a restored Old Town shophouse.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Graph%20Coffee%20Co.%20Phuket",
+      "sources": [
+        "https://www.thaiholidayguide.com/best-cafes-phuket/"
+      ],
+      "verified": false
+    },
+    {
+      "id": "dou-brew-coffee-craft",
+      "name": "Dou Brew Coffee & Craft",
+      "area": "Phuket Old Town",
+      "zone": "Phuket",
+      "station": "",
+      "line": [],
+      "lat": 7.88536,
+      "lng": 98.38912,
+      "price": 2,
+      "moods": [
+        "aesthetic"
+      ],
+      "features": [
+        "specialty"
+      ],
+      "description": "A small craft coffee bar just off Soi Rommanee in the Old Town.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dou%20Brew%20Coffee%20%26%20Craft%20Phuket",
+      "sources": [
+        "https://www.thaiholidayguide.com/best-cafes-phuket/"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ro-f-pudding-cafe",
+      "name": "ROÔF Pudding & Café",
+      "area": "Phuket Old Town",
+      "zone": "Phuket",
+      "station": "",
+      "line": [],
+      "lat": 7.88451,
+      "lng": 98.38747,
+      "price": 2,
+      "moods": [
+        "aesthetic",
+        "date"
+      ],
+      "features": [
+        "dessert"
+      ],
+      "description": "An Old Town café known for its puddings and desserts on Yaowarat Road.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=RO%C3%94F%20Pudding%20%26%20Caf%C3%A9%20Phuket",
+      "sources": [
+        "https://www.thaiholidayguide.com/best-cafes-phuket/"
+      ],
+      "verified": false
+    },
+    {
+      "id": "phuket-coffee-lab",
+      "name": "Phuket Coffee Lab",
+      "area": "Surin Beach",
+      "zone": "Phuket",
+      "station": "",
+      "line": [],
+      "lat": 7.97631,
+      "lng": 98.28496,
+      "price": 2,
+      "moods": [
+        "work"
+      ],
+      "features": [
+        "specialty",
+        "brunch"
+      ],
+      "description": "A coffee lab near Surin Beach for single-origin brews and brunch.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Phuket%20Coffee%20Lab%20Phuket",
+      "sources": [
+        "https://www.thaiholidayguide.com/best-cafes-phuket/"
+      ],
+      "verified": false
+    },
+    {
+      "id": "cafe-phuket-viewpoint",
+      "name": "Cafe Phuket Viewpoint",
+      "area": "Kata Noi",
+      "zone": "Phuket",
+      "station": "",
+      "line": [],
+      "lat": 7.80233,
+      "lng": 98.30583,
+      "price": 2,
+      "moods": [
+        "date",
+        "aesthetic"
+      ],
+      "features": [
+        "view",
+        "outdoor"
+      ],
+      "description": "A hillside café above Kata Noi with wide sea views, best at sunset.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20Phuket%20Viewpoint%20Phuket",
+      "sources": [
+        "https://www.thaiholidayguide.com/best-cafes-phuket/"
+      ],
+      "verified": false
+    },
+    {
+      "id": "air-space-hua-hin",
+      "name": "Air Space Hua Hin",
+      "area": "Khao Takiab",
+      "zone": "Hua Hin",
+      "station": "",
+      "line": [],
+      "lat": 12.51529,
+      "lng": 99.97635,
+      "price": 3,
+      "moods": [
+        "aesthetic",
+        "date"
+      ],
+      "features": [
+        "brunch"
+      ],
+      "description": "An aviation-themed café and restaurant inside a beachfront community mall south of town.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Air%20Space%20Hua%20Hin%20Hua%20Hin",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/291065/cafes"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ob-oon-boulangerie-patisserie",
+      "name": "Ob-Oon Boulangerie-Pâtisserie",
+      "area": "Naebkehardt",
+      "zone": "Hua Hin",
+      "station": "",
+      "line": [],
+      "lat": 12.57698,
+      "lng": 99.95624,
+      "price": 2,
+      "moods": [
+        "green",
+        "aesthetic"
+      ],
+      "features": [
+        "dessert",
+        "garden"
+      ],
+      "description": "A bright bakery café in the grounds of the Putahracsa resort, a short walk from the beach.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ob-Oon%20Boulangerie-P%C3%A2tisserie%20Hua%20Hin",
+      "sources": [
+        "https://www.cathaypacific.com/cx/en_BE/inspiration/travel/best-cafes-thailand.html",
+        "https://wanderlog.com/list/geoCategory/291065/cafes"
+      ],
+      "verified": false
+    },
+    {
+      "id": "velo-cafe",
+      "name": "Velo Cafe",
+      "area": "Naebkehardt",
+      "zone": "Hua Hin",
+      "station": "",
+      "line": [],
+      "lat": 12.57625,
+      "lng": 99.9567,
+      "price": 2,
+      "moods": [
+        "work"
+      ],
+      "features": [
+        "specialty"
+      ],
+      "description": "A cyclist-friendly coffee stop on Naebkehardt Road.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Velo%20Cafe%20Hua%20Hin",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/291065/cafes"
+      ],
+      "verified": false
+    },
+    {
+      "id": "srna",
+      "name": "SRNA",
+      "area": "Naebkehardt",
+      "zone": "Hua Hin",
+      "station": "",
+      "line": [],
+      "lat": 12.58175,
+      "lng": 99.95538,
+      "price": 2,
+      "moods": [
+        "work",
+        "aesthetic"
+      ],
+      "features": [
+        "specialty"
+      ],
+      "description": "One of Hua Hin's busiest specialty coffee bars, also the town's go-to for matcha.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SRNA%20Hua%20Hin",
+      "sources": [
+        "https://sprudge.com/the-sprudge-guide-to-coffee-in-hua-hin-thailand-462071.html"
+      ],
+      "verified": false
+    },
+    {
+      "id": "top-seacret-beach-cafe",
+      "name": "Top Seacret Beach Cafe",
+      "area": "Hua Hin Beach",
+      "zone": "Hua Hin",
+      "station": "",
+      "line": [],
+      "lat": 12.55193,
+      "lng": 99.96395,
+      "price": 2,
+      "moods": [
+        "date"
+      ],
+      "features": [
+        "view",
+        "outdoor"
+      ],
+      "description": "A beachside café for coffee with the sea in front of you.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Top%20Seacret%20Beach%20Cafe%20Hua%20Hin",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/291065/cafes"
+      ],
+      "verified": false
+    },
+    {
+      "id": "bru-coffee-bar",
+      "name": "BRU Coffee & Bar",
+      "area": "East Pattaya",
+      "zone": "Pattaya",
+      "station": "",
+      "line": [],
+      "lat": 12.93779,
+      "lng": 100.91291,
+      "price": 2,
+      "moods": [
+        "work"
+      ],
+      "features": [
+        "specialty",
+        "brunch"
+      ],
+      "description": "A specialty coffee bar in East Pattaya, good for coffee and breakfast.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=BRU%20Coffee%20%26%20Bar%20Pattaya",
+      "sources": [
+        "https://www.thaiholidayguide.com/best-cafes-pattaya/"
+      ],
+      "verified": false
+    },
+    {
+      "id": "la-baguette-pattaya",
+      "name": "La Baguette Pattaya",
+      "area": "Pratumnak",
+      "zone": "Pattaya",
+      "station": "",
+      "line": [],
+      "lat": 12.90959,
+      "lng": 100.86913,
+      "price": 2,
+      "moods": [
+        "date"
+      ],
+      "features": [
+        "dessert",
+        "brunch"
+      ],
+      "description": "A French-style bakery café, a long-time favourite for pastries and breakfast.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=La%20Baguette%20Pattaya%20Pattaya",
+      "sources": [
+        "https://www.tagthai.com/content/p/the-5-best-pattaya-cafes-to-visit"
+      ],
+      "verified": false
+    },
+    {
+      "id": "cabbages-condoms",
+      "name": "Cabbages & Condoms",
+      "area": "Pratumnak",
+      "zone": "Pattaya",
+      "station": "",
+      "line": [],
+      "lat": 12.91569,
+      "lng": 100.85836,
+      "price": 2,
+      "moods": [
+        "green",
+        "date"
+      ],
+      "features": [
+        "garden",
+        "view"
+      ],
+      "description": "A garden café and restaurant at the Birds and Bees resort that supports a health charity.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cabbages%20%26%20Condoms%20Pattaya",
+      "sources": [
+        "https://thethaiger.com/guides/best-of/top-5-cafes-in-pattaya"
+      ],
+      "verified": false
+    },
+    {
+      "id": "jasmin-s-cafe",
+      "name": "Jasmin's Café",
+      "area": "Central Pattaya",
+      "zone": "Pattaya",
+      "station": "",
+      "line": [],
+      "lat": 12.93729,
+      "lng": 100.88504,
+      "price": 1,
+      "moods": [
+        "budget"
+      ],
+      "features": [
+        "brunch"
+      ],
+      "description": "A popular, good-value café for Thai and Western breakfasts.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jasmin%27s%20Caf%C3%A9%20Pattaya",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/282586/cafes"
+      ],
+      "verified": false
+    },
+    {
+      "id": "chivit-thamma-da",
+      "name": "Chivit Thamma Da",
+      "area": "Kok River",
+      "zone": "Chiang Rai",
+      "station": "",
+      "line": [],
+      "lat": 19.92174,
+      "lng": 99.84521,
+      "price": 3,
+      "moods": [
+        "date",
+        "green"
+      ],
+      "features": [
+        "river",
+        "garden",
+        "dessert"
+      ],
+      "description": "A colonial-style coffee house and bistro on the Kok River with a big garden.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chivit%20Thamma%20Da%20Chiang%20Rai",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/4499"
+      ],
+      "verified": false
+    },
+    {
+      "id": "polar-boulangerie",
+      "name": "Polar Boulangerie",
+      "area": "Ban Hong O",
+      "zone": "Chiang Rai",
+      "station": "",
+      "line": [],
+      "lat": 19.90849,
+      "lng": 99.78308,
+      "price": 2,
+      "moods": [
+        "aesthetic"
+      ],
+      "features": [
+        "dessert"
+      ],
+      "description": "A bakery café on the bypass road known for bread and pastries.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Polar%20Boulangerie%20Chiang%20Rai",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/4499"
+      ],
+      "verified": false
+    },
+    {
+      "id": "kunda-vegetarian-cafe",
+      "name": "Kunda Vegetarian Café",
+      "area": "City centre",
+      "zone": "Chiang Rai",
+      "station": "",
+      "line": [],
+      "lat": 19.90716,
+      "lng": 99.82885,
+      "price": 1,
+      "moods": [
+        "budget"
+      ],
+      "features": [],
+      "description": "A small vegetarian and vegan café in town, known for its burgers.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kunda%20Vegetarian%20Caf%C3%A9%20Chiang%20Rai",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/4499"
+      ],
+      "verified": false
+    },
+    {
+      "id": "cafe-8-98-ao-nang",
+      "name": "Café 8.98 Ao Nang",
+      "area": "Ao Nang",
+      "zone": "Krabi",
+      "station": "",
+      "line": [],
+      "lat": 8.03259,
+      "lng": 98.82458,
+      "price": 2,
+      "moods": [
+        "date"
+      ],
+      "features": [
+        "brunch"
+      ],
+      "description": "Ao Nang's best-known breakfast and brunch café, a short walk from the beach.",
+      "hours": "",
+      "openingHours": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%208.98%20Ao%20Nang%20Krabi",
+      "sources": [
+        "https://wanderlog.com/list/geoCategory/291046/cafes"
       ],
       "verified": false
     }

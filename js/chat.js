@@ -72,6 +72,12 @@ const WORD_RULES = [
 // Words for each part of town. The zone names must match cafes.json
 // exactly; initChat drops any that don't, so a renamed zone can't break the chat.
 const ZONE_RULES = [
+  { words: ['chiang mai', 'chiangmai', 'nimman', 'nimmanhaemin'], thai: ['เชียงใหม่', 'นิมมาน'], zone: 'Chiang Mai' },
+  { words: ['chiang rai', 'chiangrai'], thai: ['เชียงราย'], zone: 'Chiang Rai' },
+  { words: ['phuket', 'patong', 'kata', 'surin'], thai: ['ภูเก็ต', 'ป่าตอง', 'กะตะ'], zone: 'Phuket' },
+  { words: ['hua hin', 'huahin'], thai: ['หัวหิน'], zone: 'Hua Hin' },
+  { words: ['pattaya', 'jomtien', 'pratumnak'], thai: ['พัทยา', 'จอมเทียน'], zone: 'Pattaya' },
+  { words: ['krabi', 'ao nang', 'aonang'], thai: ['กระบี่', 'อ่าวนาง'], zone: 'Krabi' },
   { words: ['ari', 'phaya thai', 'sanam pao'], thai: ['อารีย์', 'พญาไท', 'สนามเป้า'], zone: 'Ari & Phaya Thai' },
   { words: ['thonglor', 'thong lo', 'thonglo', 'ekkamai', 'ekamai', 'phra khanong'], thai: ['ทองหล่อ', 'เอกมัย', 'พระโขนง'], zone: 'Thonglor, Ekkamai & Phra Khanong' },
   { words: ['siam', 'ratchathewi', 'phloen chit', 'ploenchit', 'chidlom', 'lumphini'], thai: ['สยาม', 'ราชเทวี', 'เพลินจิต', 'ชิดลม', 'ลุมพินี'], zone: 'Siam & Central' },

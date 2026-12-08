@@ -32,7 +32,7 @@ const cafes = (n) => `${num(n)} ${Number(n) === 1 ? 'café' : 'cafés'}`;
 export const num = (n) => Number(n).toLocaleString('en-US');
 
 const en = {
-  'page.title': 'Kafé Bangkok · find a café that fits your mood',
+  'page.title': 'Kafé Thailand · find a café that fits your mood',
   skip: 'Skip to content',
 
   // Top bar
@@ -51,9 +51,9 @@ const en = {
   'hero.pillMore': ' · Café finder',
   'hero.timeIn': 'Time in Bangkok:',
   'hero.city': 'Bangkok',
-  'hero.title': 'Find your Bangkok café, <em>today</em>.',
-  'hero.cups': 'Two Kafé Bangkok cups: an iced coffee with a straw, and a navy hot cup with a lid',
-  'hero.lead': "Pick a mood and a part of town, and we'll match you with a café: a garden in Ari, a quiet desk in Thonglor, a seat by the river in Thonburi.",
+  'hero.title': 'Find your café in Bangkok and beyond, <em>today</em>.',
+  'hero.cups': 'Two Kafé Thailand cups: an iced coffee with a straw, and a navy hot cup with a lid',
+  'hero.lead': "Pick a mood and a part of town, and we'll match you with a café: a garden in Ari, a quiet desk in Thonglor, a seat by the river in Thonburi, or the must-go spots in Chiang Mai, Phuket, Hua Hin, Pattaya, Chiang Rai and Krabi.",
   'hero.find': 'Find my café',
   'hero.ask': 'Ask the barista',
   'hero.openLate': 'Open late right now',
@@ -345,7 +345,7 @@ const en = {
   'suggest.again': 'Suggest another café',
 
   // Footer
-  'footer.byline': 'Kafé Bangkok · a project by Dilshan Gulati',
+  'footer.byline': 'Kafé Thailand · a project by Dilshan Gulati',
   'footer.privacy': 'Privacy: no cookies and no ads. Visits are counted anonymously, and an email you add to a suggestion is only used to reply to you.',
   'footer.copyright': '© 2026 Dilshan Gulati. All rights reserved.',
   'footer.portfolio': 'Portfolio',
@@ -474,7 +474,7 @@ const en = {
 };
 
 const th = {
-  'page.title': 'Kafé Bangkok · หาคาเฟ่ที่ใช่สำหรับอารมณ์วันนี้',
+  'page.title': 'Kafé Thailand · หาคาเฟ่ที่ใช่สำหรับอารมณ์วันนี้',
   skip: 'ข้ามไปยังเนื้อหา',
 
   'nav.label': 'เมนูหลัก',
@@ -492,9 +492,9 @@ const th = {
   'hero.timeIn': 'เวลาในกรุงเทพฯ:',
   'hero.city': 'กรุงเทพฯ',
   // ⁠ is an invisible "word joiner": it stops the line breaking inside ที่ใช่ ("the right one")
-  'hero.title': 'หาคาเฟ่กรุงเทพฯ ที่⁠ใช่สำหรับ<em>วันนี้</em>',
-  'hero.cups': 'แก้วกาแฟ Kafé Bangkok สองใบ: กาแฟเย็นพร้อมหลอด และแก้วกาแฟร้อนสีกรมท่าพร้อมฝา',
-  'hero.lead': 'เลือกบรรยากาศและย่านที่อยากไป แล้วเราจะจับคู่คาเฟ่ให้ ไม่ว่าจะเป็นสวนสวยในอารีย์ มุมนั่งทำงานเงียบ ๆ ในทองหล่อ หรือที่นั่งริมแม่น้ำฝั่งธนฯ',
+  'hero.title': 'หาคาเฟ่ที่⁠ใช่ทั่วไทยสำหรับ<em>วันนี้</em>',
+  'hero.cups': 'แก้วกาแฟ Kafé Thailand สองใบ: กาแฟเย็นพร้อมหลอด และแก้วกาแฟร้อนสีกรมท่าพร้อมฝา',
+  'hero.lead': 'เลือกบรรยากาศและย่านที่อยากไป แล้วเราจะจับคู่คาเฟ่ให้ ไม่ว่าจะเป็นสวนสวยในอารีย์ มุมนั่งทำงานเงียบ ๆ ในทองหล่อ ที่นั่งริมแม่น้ำฝั่งธนฯ หรือคาเฟ่ห้ามพลาดในเชียงใหม่ ภูเก็ต หัวหิน พัทยา เชียงราย และกระบี่',
   'hero.find': 'หาคาเฟ่ให้ฉัน',
   'hero.ask': 'ถามบาริสต้า',
   'hero.openLate': 'ร้านที่เปิดดึกตอนนี้',
@@ -767,7 +767,7 @@ const th = {
   'suggest.thanksAfter': ' แล้ว เราจะเช็กใน Google Maps และเพิ่มลงในลิสต์ถ้าเหมาะ',
   'suggest.again': 'แนะนำร้านอื่นอีก',
 
-  'footer.byline': 'Kafé Bangkok · โปรเจกต์โดย Dilshan Gulati',
+  'footer.byline': 'Kafé Thailand · โปรเจกต์โดย Dilshan Gulati',
   'footer.privacy': 'ความเป็นส่วนตัว: ไม่มีคุกกี้และไม่มีโฆษณา นับการเข้าชมแบบไม่ระบุตัวตน และอีเมลที่คุณใส่ในคำแนะนำจะใช้เพื่อตอบกลับคุณเท่านั้น',
   'footer.copyright': '© 2026 Dilshan Gulati สงวนลิขสิทธิ์',
   'footer.portfolio': 'ผลงาน',
