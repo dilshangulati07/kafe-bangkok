@@ -2,7 +2,7 @@
 
 **Find a Bangkok café that fits your mood**: a date spot, a green escape, a quiet place to work, somewhere pretty, or somewhere cheap.
 
-**Live demo: [kafe-bangkok.pages.dev](https://kafe-bangkok.pages.dev)**
+**Live demo: [kafe-thailand.pages.dev](https://kafe-thailand.pages.dev)**
 
 Kafé Thailand is a café finder for Bangkok, in English and Thai. You pick a mood, a few must-haves and a part of town, and it ranks 160 hand-picked cafés with a match score and a short reason for each one. It also has a rule-based chat "barista", a map, a café crawl planner and stats, plus about 470 more cafés from OpenStreetMap.
 

@@ -160,7 +160,7 @@ Then open http://localhost:8000.
 
 ## Deploy
 
-The site is on Cloudflare Pages at https://kafe-bangkok.pages.dev, connected to this GitHub repository: every push to `main` deploys it.
+The site is on Cloudflare Pages at https://kafe-thailand.pages.dev, connected to this GitHub repository: every push to `main` deploys it.
 
 1. In Cloudflare, Workers & Pages → Create → Pages → Connect to Git, and pick this repository. Framework preset: None. Build command: empty. Build output directory: `/` (the project root).
 2. Bind the D1 database `dilshan-sites` to the project as `DB` (the project's Settings → Bindings → Add → D1 database). Deploy again so the binding takes effect.
