@@ -1,10 +1,12 @@
 # Kafé Thailand
 
-**Find a Bangkok café that fits your mood**: a date spot, a green escape, a quiet place to work, somewhere pretty, or somewhere cheap.
+**Find a café in Thailand that fits your mood**: a date spot, a green escape, a quiet place to work, somewhere pretty, or somewhere cheap.
 
 **Live demo: [kafe-thailand.pages.dev](https://kafe-thailand.pages.dev)**
 
-Kafé Thailand is a café finder for Bangkok, in English and Thai. You pick a mood, a few must-haves and a part of town, and it ranks 160 hand-picked cafés with a match score and a short reason for each one. It also has a rule-based chat "barista", a map, a café crawl planner and stats, plus about 470 more cafés from OpenStreetMap.
+Kafé Thailand is a café finder for Bangkok and the rest of Thailand, in English and Thai. You pick a mood, a few must-haves and an area, and it ranks cafés with a match score and a short reason for each one. It covers 2,038 cafés in 86 areas: 197 hand-picked (including must-go cafés in Chiang Mai, Phuket, Hua Hin, Pattaya, Krabi, Koh Samui and more) and 1,841 from OpenStreetMap. It also has a rule-based chat "barista", a map, a café crawl planner and stats.
+
+It is part of a small network of sites: [Thai Trips](https://thai-trips.pages.dev) shows how to get to each area by train, bus, van or boat, and [Metro Buddy](https://metro-buddy.pages.dev) plans the BTS and MRT route inside Bangkok.
 
 It's built with plain HTML, CSS and JavaScript: no framework, no build step and no API keys. A small backend (Cloudflare Pages Functions and a D1 database, in `functions/`) saves café suggestions and anonymous usage counts. I built it as a final-year IT portfolio project.
 
@@ -66,8 +68,8 @@ Cafés in Bangkok open and close often, so check Google Maps before you go.
 The site loads its data with `fetch`, so it needs a local web server. Opening `index.html` directly won't work.
 
 ```bash
-git clone https://github.com/dilshangulati07/kafe-bangkok.git
-cd kafe-bangkok
+git clone https://github.com/dilshangulati07/kafe-thailand.git
+cd kafe-thailand
 python -m http.server 8000
 ```
 

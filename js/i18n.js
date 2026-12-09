@@ -326,7 +326,7 @@ const en = {
   // Suggest a café
   'suggest.label': '07 / Suggest',
   'suggest.title': 'Suggest a café',
-  'suggest.intro': "Know a Bangkok café that should be on the list? Tell us about it. Every suggestion is checked on Google Maps before it's added.",
+  'suggest.intro': "Know a café in Thailand that should be on the list? Tell us about it. Every suggestion is checked on Google Maps before it's added.",
   'suggest.name': 'Café name',
   'suggest.area': 'Area',
   'suggest.areaPlaceholder': 'For example Ari or Thonglor',
@@ -760,7 +760,7 @@ const th = {
 
   'suggest.label': '07 / แนะนำ',
   'suggest.title': 'แนะนำคาเฟ่',
-  'suggest.intro': 'รู้จักคาเฟ่ในกรุงเทพฯ ที่ควรอยู่ในลิสต์ไหม? บอกเราหน่อย ทุกร้านที่แนะนำมาจะถูกเช็กใน Google Maps ก่อนเพิ่ม',
+  'suggest.intro': 'รู้จักคาเฟ่ในไทยที่ควรอยู่ในลิสต์ไหม? บอกเราหน่อย ทุกร้านที่แนะนำมาจะถูกเช็กใน Google Maps ก่อนเพิ่ม',
   'suggest.name': 'ชื่อร้าน',
   'suggest.area': 'ย่าน',
   'suggest.areaPlaceholder': 'เช่น อารีย์ หรือ ทองหล่อ',
