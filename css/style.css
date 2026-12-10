@@ -2267,8 +2267,13 @@ html:has(.drawer[open]) {
   display: none;
 }
 
-.drawer__maps {
+.drawer__maps,
+.drawer__stay {
   width: 100%;
+}
+
+.drawer__stay {
+  margin-top: var(--space-2);
 }
 
 .drawer__head {

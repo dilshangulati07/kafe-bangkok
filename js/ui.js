@@ -748,7 +748,8 @@ function mapsButtonHtml(cafe) {
     <a class="btn btn--primary drawer__maps" data-id="${escapeHtml(cafe.id)}" href="${escapeHtml(cafe.mapsUrl)}" target="_blank" rel="noopener noreferrer">
       ${escapeHtml(t('drawer.maps'))}<span class="visually-hidden">${escapeHtml(t('newTab'))}</span>
       ${icon(ICONS.external, 'icon icon--sm')}
-    </a>`;
+    </a>${Number.isFinite(cafe.lat) && Number.isFinite(cafe.lng) ? `
+    <a class="btn btn--secondary drawer__stay" href="https://stay-thailand.pages.dev/#near=${cafe.lat.toFixed(5)},${cafe.lng.toFixed(5)}&nn=${encodeURIComponent(cafe.name)}">${escapeHtml(t('drawer.stay'))}</a>` : ''}`;
 }
 
 // Only make links out of normal web addresses (http or https). This stops

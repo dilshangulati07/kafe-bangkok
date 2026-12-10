@@ -61,6 +61,19 @@ let osmResults = [];         // the OpenStreetMap cafés that pass the filters
 let osmShown = 0;            // how many of them have cards on screen
 let osmListOpen = false;     // has "Show more cafés" been pressed?
 let chains = defaultChains(); // "Include chains" and the brand dropdown
+// A point to look around, from a link like #near=13.7465,100.5348&nn=Siam%20Kempinski
+// (Stay Thailand's "Cafés nearby" button). Cafés within NEAR_RADIUS of it, closest first.
+let nearSpot = null;
+const NEAR_RADIUS = 1500;
+function metresBetween(lat1, lng1, lat2, lng2) {
+  const r = Math.PI / 180;
+  const x = Math.sin((lat2 - lat1) * r / 2) ** 2 + Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin((lng2 - lng1) * r / 2) ** 2;
+  return 2 * 6371000 * Math.asin(Math.sqrt(x));
+}
+const fromSpot = (cafe) => metresBetween(nearSpot.lat, nearSpot.lng, cafe.lat, cafe.lng);
+function nearText() {
+  return getLang() === 'th' ? `คาเฟ่ใกล้ ${nearSpot.name} (ภายใน 1.5 กม.)` : `Cafés near ${nearSpot.name} (within 1.5 km), closest first`;
+}
 
 // Cafés the user has hearted or been to. Each is a Set of café ids.
 const saved = { favourites: new Set(), visited: new Set() };
@@ -263,10 +276,13 @@ const SORTERS = {
 // The finder's cafés, filtered and sorted (by the chosen sort, unless
 // another sorter is passed in: "Surprise me" always wants best matches).
 function rankCafes(sorter = SORTERS[sortBy]) {
-  const results = cafes
+  let results = cafes
     .filter((cafe) => passesFilters(cafe, prefs))
     .map((cafe) => scoreOne(cafe, prefs));
   results.sort(sorter);
+  if (nearSpot) {
+    results = results.filter((r) => fromSpot(r.cafe) <= NEAR_RADIUS).sort((a, b) => fromSpot(a.cafe) - fromSpot(b.cafe));
+  }
   return results;
 }
 
@@ -557,6 +573,7 @@ function prefsToHash(p, sort, chainChoice) {
   if (sort !== 'best') parts.push(`sort=${sort}`);
   if (chainChoice.on) parts.push('c=1');
   if (chainChoice.on && chainChoice.brand !== 'Any') parts.push(`b=${zoneSlug(chainChoice.brand)}`);
+  if (nearSpot) parts.push(`near=${nearSpot.lat},${nearSpot.lng}&nn=${encodeURIComponent(nearSpot.name)}`);
   return parts.join('&');
 }
 
@@ -576,6 +593,10 @@ function hashToState(hash) {
     query: params.get('q') || '',
   };
   const sort = params.get('sort');
+  const [nearLat, nearLng] = (params.get('near') || '').split(',').map(Number);
+  nearSpot = params.get('near') && Number.isFinite(nearLat) && Number.isFinite(nearLng)
+    ? { lat: nearLat, lng: nearLng, name: (params.get('nn') || '').slice(0, 80) || `${nearLat.toFixed(3)}, ${nearLng.toFixed(3)}` }
+    : null;
   const chainChoice = cleanChains({ on: params.get('c') === '1', brand: brandFromSlug(params.get('b') || 'Any') });
   return { prefs: cleanPrefs(raw, zoneNames), sort: SORT_OPTIONS.includes(sort) ? sort : 'best', chains: chainChoice };
 }
@@ -634,8 +655,10 @@ function update() {
   shownCount = Math.min(RESULTS_BATCH, currentResults.length);
   renderResults(currentResults, shownCount, meta, saved, compareIds);
   if (currentResults.length === 0) setEmptyMessage(emptyMessage());
+  const countEl = document.getElementById('result-count');
+  if (nearSpot && countEl) countEl.textContent = `${countEl.textContent} · ${nearText()}`;
   // A province with only OpenStreetMap cafés: open that list straight away
-  if (onlyOsmZone(prefs.zone) && !osmListOpen) {
+  if ((onlyOsmZone(prefs.zone) || nearSpot) && !osmListOpen) {
     osmListOpen = true;
     needOsm().catch(() => {});
   }
@@ -750,6 +773,7 @@ function updateOsm(keep = 0) {
   }
 
   osmResults = filterOsmCafes(prefs, chains);
+  if (nearSpot) osmResults = osmResults.filter((cafe) => fromSpot(cafe) <= NEAR_RADIUS).sort((a, b) => fromSpot(a) - fromSpot(b));
   title.textContent = t('more.title', { n: osmResults.length });
   openButton.hidden = osmListOpen;
   osmShown = osmListOpen ? Math.min(Math.max(OSM_BATCH, keep), osmResults.length) : 0;
@@ -839,6 +863,7 @@ function showChainsFromChat(chatPrefs) {
 }
 
 function clearFilters(form, button) {
+  nearSpot = null;
   prefs = defaultPrefs();
   chains = defaultChains();
   writePrefs(form, prefs);
@@ -1005,6 +1030,7 @@ function startFinder() {
 
   // A friend's link: take them straight to the results it describes
   if (openedSharedLink) document.getElementById('finder').scrollIntoView();
+  if (nearSpot) showToast(nearText());
 }
 
 

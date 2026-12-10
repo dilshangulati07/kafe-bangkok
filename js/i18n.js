@@ -41,6 +41,7 @@ const en = {
   'nav.savedBadge': ' saved',
   'nav.find': 'Find a café',
   'nav.trips': 'Trips',
+  'nav.stay': 'Hotels',
   'nav.areas': 'Neighbourhoods',
   'nav.barista': 'Ask the barista',
   'nav.saved': 'Saved',
@@ -183,6 +184,7 @@ const en = {
   'drawer.goodFor': 'Good for',
   'drawer.sources': 'Sources',
   'drawer.maps': 'Open in Google Maps',
+  'drawer.stay': 'Hotels near this café',
   newTab: ' (opens in a new tab)',
 
   // Map
@@ -361,6 +363,7 @@ const en = {
   'footer.how': 'How it works',
   'footer.suggest': 'Suggest a café',
   'footer.trips': 'Thai Trips: trains and buses',
+  'footer.stay': 'Stay Thailand: hotels',
   'footer.metro': 'Metro Buddy: Bangkok BTS and MRT',
   'footer.data': "Café data compiled from public guides and cafés' own websites",
   'footer.locations': 'Café locations from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors and <a href="https://www.wongnai.com/">Wongnai</a> listings.',
@@ -493,6 +496,7 @@ const th = {
   'nav.savedBadge': ' ร้านที่บันทึกไว้',
   'nav.find': 'หาคาเฟ่',
   'nav.trips': 'เที่ยวต่างจังหวัด',
+  'nav.stay': 'โรงแรม',
   'nav.areas': 'ย่าน',
   'nav.barista': 'ถามบาริสต้า',
   'nav.saved': 'ที่บันทึกไว้',
@@ -628,6 +632,7 @@ const th = {
   'drawer.goodFor': 'เหมาะกับ',
   'drawer.sources': 'แหล่งข้อมูล',
   'drawer.maps': 'เปิดใน Google Maps',
+  'drawer.stay': 'โรงแรมใกล้คาเฟ่นี้',
   newTab: ' (เปิดในแท็บใหม่)',
 
   'map.label': 'แผนที่คาเฟ่ในผลการค้นหา',
@@ -794,6 +799,7 @@ const th = {
   'footer.how': 'ใช้งานยังไง',
   'footer.suggest': 'แนะนำคาเฟ่',
   'footer.trips': 'Thai Trips: รถไฟและรถทัวร์',
+  'footer.stay': 'Stay Thailand: โรงแรม',
   'footer.metro': 'Metro Buddy: BTS และ MRT กรุงเทพฯ',
   'footer.data': 'ข้อมูลคาเฟ่รวบรวมจากคู่มือสาธารณะและเว็บไซต์ของร้าน',
   'footer.locations': 'ตำแหน่งร้านจากผู้ร่วมพัฒนา <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> และข้อมูลร้านใน <a href="https://www.wongnai.com/">Wongnai</a>',
